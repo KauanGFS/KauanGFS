@@ -1,12 +1,9 @@
-- 👋 Hi, I’m @KauanGFS
-- 👀 I’m interested in learn more
-- 🌱 I’m currently learning Sistem Development
-- 💞️ I’m looking to collaborate on others devs
-- 📫 How to reach me Gabrielkauan6406@gmail.com
-- 😄 Pronouns: he
-- ⚡ Fun fact: i learn fast
+## Kauan Gabriel Ferreira Santos
 
-<!---
-KauanGFS/KauanGFS is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Técnico em Desenvolvimento de Sistemas pela Etec de Carapicuíba e estudante de Análise e Desenvolvimento de Sistemas na Fatec Carapicuíba (início em 2027). Sou estagiário de TI na Asconsult, onde desenvolvo sites e dou suporte à infraestrutura da empresa.
+
+**Tecnologias:** HTML, CSS, JavaScript, PHP, Python, C#, MySQL
+**Ferramentas:** Git, VS Code, Figma, brModelo
+**Estudando agora:** IA aplicada ao desenvolvimento de software
+
+**Contato:** gabrielkauan6406@gmail.com · [LinkedIn](https://www.linkedin.com/in/kauan-gabriel-ferreira-santos-a65aab292/)
